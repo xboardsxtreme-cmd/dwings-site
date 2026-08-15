@@ -5,12 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>D Wings &amp; Ribs — Wings, Ribs &amp; Chipotle Fries in National City, CA</title>
 
-<!-- ══════════════════════════════════════════════════════════════
-     IMPORTANTE: cuando el sitio este en linea, cambia la linea de
-     abajo por tu dominio real. Ejemplo:
-     <link rel="canonical" href="https://dwingsusa.com/">
-     Las etiquetas og:image y og:url la usan automaticamente.
-     ══════════════════════════════════════════════════════════════ -->
+<!-- Dominio oficial: dwingsusa.com
+     Si algun dia cambia, hay que actualizarlo tambien en og:image,
+     og:url, twitter:image y en el bloque de schema mas abajo. -->
 <link rel="canonical" href="https://dwingsusa.com/">
 
 <meta name="description" content="Wings nunca congeladas, baby back ribs y chipotle fries en National City. 12 salsas de la casa. Ordena en linea o llama al (619) 546-6789.">
@@ -313,6 +310,9 @@
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
     gap: 2px;
     margin-top: 3rem;
+    /* Sin esto, las tarjetas de una misma fila se estiran a la altura
+       de la mas alta y las cortas quedan como cajas negras vacias. */
+    align-items: start;
   }
 
   .menu-card {
@@ -1259,11 +1259,11 @@
         <div class="card-bg"></div>
         <div class="card-name" style="margin-bottom:1rem;">SALADS</div>
         <div style="margin-bottom:1rem;">
+          <img src="img/salad.jpg" loading="lazy" decoding="async" alt="Buffalo Salad" style="width:100%;height:160px;object-fit:cover;border-radius:4px;display:block;margin-bottom:0.4rem;">
           <div style="font-family:'Bebas Neue',sans-serif;font-size:1rem;color:var(--red);letter-spacing:1px;">BUFFALO SALAD</div>
           <p class="card-desc">Crisp lettuce, tomatoes, carrots, celery, corn, blue cheese &amp; buffalo chicken.</p>
         </div>
         <div>
-          <img src="img/salad.jpg" loading="lazy" decoding="async" alt="Caesar Salad" style="width:100%;height:160px;object-fit:cover;border-radius:4px;display:block;margin-bottom:0.4rem;">
           <img src="img/caesar-salad.jpg" loading="lazy" decoding="async" alt="Caesar Salad" style="width:100%;height:160px;object-fit:cover;border-radius:4px;display:block;margin-bottom:0.4rem;">
           <div style="font-family:'Bebas Neue',sans-serif;font-size:1rem;color:var(--red);letter-spacing:1px;">CAESAR SALAD</div>
           <p class="card-desc">Classic romaine, parmesan, croutons &amp; Caesar dressing.</p>
