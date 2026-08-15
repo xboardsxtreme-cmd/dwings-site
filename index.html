@@ -1,0 +1,1861 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>D Wings &amp; Ribs — Wings, Ribs &amp; Chipotle Fries in National City, CA</title>
+
+<!-- ══════════════════════════════════════════════════════════════
+     IMPORTANTE: cuando el sitio este en linea, cambia la linea de
+     abajo por tu dominio real. Ejemplo:
+     <link rel="canonical" href="https://dwingsusa.com/">
+     Las etiquetas og:image y og:url la usan automaticamente.
+     ══════════════════════════════════════════════════════════════ -->
+<link rel="canonical" href="https://dwingsusa.com/">
+
+<meta name="description" content="Wings nunca congeladas, baby back ribs y chipotle fries en National City. 12 salsas de la casa. Ordena en linea o llama al (619) 546-6789.">
+<meta name="theme-color" content="#D00000">
+
+<!-- Icono de la pestana -->
+<link rel="icon" type="image/jpeg" href="img/logo.jpg">
+<link rel="apple-touch-icon" href="img/logo.jpg">
+
+<!-- Como se ve al compartir en WhatsApp / Facebook / iMessage -->
+<meta property="og:type" content="restaurant">
+<meta property="og:site_name" content="D Wings &amp; Ribs">
+<meta property="og:title" content="D Wings &amp; Ribs — Eat Like a Viking">
+<meta property="og:description" content="Nunca congeladas. Siempre al fuego. Wings, ribs y chipotle fries en National City, CA.">
+<meta property="og:image" content="https://dwingsusa.com/img/original-wings.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://dwingsusa.com/">
+<meta property="og:locale" content="en_US">
+
+<!-- Como se ve al compartir en X / Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="D Wings &amp; Ribs — Eat Like a Viking">
+<meta name="twitter:description" content="Nunca congeladas. Siempre al fuego. Wings, ribs y chipotle fries en National City, CA.">
+<meta name="twitter:image" content="https://dwingsusa.com/img/original-wings.jpg">
+
+<!-- La foto de fondo del hero se precarga: es lo primero que se ve -->
+<link rel="preload" as="image" href="img/hero-bg.jpg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Bangers&amp;family=Permanent+Marker&amp;family=Oswald:wght@400;700&amp;display=swap" rel="stylesheet">
+<style>
+  :root {
+    --red: #D00000;
+    --black: #0D0D0D;
+    --white: #F5F0E8;
+    --gold: #FFB800;
+    --smoke: #1a1a1a;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: var(--black);
+    color: var(--white);
+    font-family: 'Oswald', sans-serif;
+    overflow-x: hidden;
+    cursor: default;
+  }
+
+  /* ─── NOISE OVERLAY ─── */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
+    pointer-events: none;
+    z-index: 9999;
+    opacity: 0.35;
+  }
+
+  /* ─── HERO ─── */
+  .hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    background: url("img/hero-bg.jpg") center center / cover no-repeat;
+    overflow: hidden;
+    padding: 2rem;
+  }
+
+  .hero::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.25) 0%, rgba(13,13,13,0.3) 60%, var(--black) 100%);
+    pointer-events: none;
+  }
+
+  .flame-bg {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+  }
+  .flame {
+    position: absolute;
+    bottom: -20px;
+    width: 60px;
+    height: 120px;
+    border-radius: 50% 50% 30% 30%;
+    animation: flicker 1.5s ease-in-out infinite alternate;
+    opacity: 0.15;
+  }
+  .flame:nth-child(1)  { left: 5%;  background: #ff4400; height: 90px;  animation-delay: 0s; }
+  .flame:nth-child(2)  { left: 12%; background: #ff6600; height: 130px; animation-delay: .3s; }
+  .flame:nth-child(3)  { left: 20%; background: #ff4400; height: 80px;  animation-delay: .6s; }
+  .flame:nth-child(4)  { left: 30%; background: #cc2200; height: 110px; animation-delay: .1s; }
+  .flame:nth-child(5)  { left: 40%; background: #ff6600; height: 150px; animation-delay: .4s; }
+  .flame:nth-child(6)  { left: 50%; background: #ff4400; height: 100px; animation-delay: .7s; }
+  .flame:nth-child(7)  { left: 60%; background: #cc2200; height: 130px; animation-delay: .2s; }
+  .flame:nth-child(8)  { left: 70%; background: #ff6600; height: 90px;  animation-delay: .5s; }
+  .flame:nth-child(9)  { left: 80%; background: #ff4400; height: 120px; animation-delay: .8s; }
+  .flame:nth-child(10) { left: 90%; background: #cc2200; height: 100px; animation-delay: .15s; }
+
+  @keyframes flicker {
+    from { transform: scaleX(1) scaleY(1) translateY(0); opacity: 0.12; }
+    to   { transform: scaleX(1.15) scaleY(1.1) translateY(-10px); opacity: 0.2; }
+  }
+
+  .hero-badge {
+    width: 130px;
+    height: 130px;
+    background: var(--black);
+    border-radius: 50%;
+    border: 5px solid var(--red);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1.5rem;
+    position: relative;
+    animation: pulse-badge 2.5s ease-in-out infinite;
+    box-shadow: 0 0 40px rgba(208,0,0,0.5);
+  }
+  @keyframes pulse-badge {
+    0%, 100% { box-shadow: 0 0 30px rgba(208,0,0,0.4); }
+    50%       { box-shadow: 0 0 60px rgba(208,0,0,0.8); }
+  }
+  .badge-d {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 4rem;
+    color: var(--red);
+    line-height: 1;
+    letter-spacing: -2px;
+  }
+  .badge-wing {
+    font-size: 1.1rem;
+    color: var(--white);
+    letter-spacing: 3px;
+    font-family: 'Oswald', sans-serif;
+    font-weight: 700;
+    font-size: 0.55rem;
+  }
+
+  .hero-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(4rem, 15vw, 11rem);
+    line-height: 0.88;
+    letter-spacing: -2px;
+    color: var(--white);
+    position: relative;
+    z-index: 2;
+    animation: slideUp .8s cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+  .hero-title span {
+    color: var(--red);
+    display: block;
+  }
+
+  .hero-sub {
+    font-family: 'Permanent Marker', cursive;
+    font-size: clamp(1.1rem, 3vw, 1.8rem);
+    color: var(--gold);
+    margin-top: 1rem;
+    animation: slideUp .8s .2s cubic-bezier(0.16, 1, 0.3, 1) both;
+    letter-spacing: 1px;
+  }
+
+  .hero-tagline {
+    font-family: 'Oswald', sans-serif;
+    font-size: clamp(0.8rem, 2vw, 1.1rem);
+    color: rgba(245,240,232,0.6);
+    letter-spacing: 6px;
+    text-transform: uppercase;
+    margin-top: 0.5rem;
+    animation: slideUp .8s .35s cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+
+  .hero-cta {
+    display: inline-flex;
+    gap: 1rem;
+    margin-top: 2.5rem;
+    animation: slideUp .8s .5s cubic-bezier(0.16, 1, 0.3, 1) both;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .btn {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.3rem;
+    letter-spacing: 2px;
+    padding: 0.8rem 2.2rem;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    transition: transform 0.15s, box-shadow 0.15s;
+  }
+  .btn:hover { transform: translateY(-3px) scale(1.03); }
+
+  .btn-primary {
+    background: var(--red);
+    color: var(--white);
+    clip-path: polygon(6px 0%, 100% 0%, calc(100% - 6px) 100%, 0% 100%);
+    box-shadow: 4px 4px 0 #700000;
+  }
+  .btn-primary:hover { box-shadow: 6px 6px 0 #700000; }
+
+  .btn-outline {
+    background: transparent;
+    color: var(--white);
+    border: 3px solid var(--white);
+    clip-path: polygon(6px 0%, 100% 0%, calc(100% - 6px) 100%, 0% 100%);
+  }
+  .btn-outline:hover { background: var(--white); color: var(--black); }
+
+  @keyframes slideUp {
+    from { opacity: 0; transform: translateY(40px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  /* ─── MARQUEE STRIP ─── */
+  .marquee-strip {
+    background: var(--red);
+    overflow: hidden;
+    padding: 0.7rem 0;
+    white-space: nowrap;
+  }
+  .marquee-inner {
+    display: inline-block;
+    animation: marquee 20s linear infinite;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.1rem;
+    letter-spacing: 3px;
+    color: var(--white);
+  }
+  .marquee-inner span { margin: 0 2rem; }
+  .marquee-inner .dot { color: var(--gold); }
+  @keyframes marquee {
+    from { transform: translateX(0); }
+    to   { transform: translateX(-50%); }
+  }
+
+  /* ─── SECTION ─── */
+  section { padding: 5rem 2rem; }
+
+  .section-label {
+    font-family: 'Permanent Marker', cursive;
+    font-size: 1rem;
+    color: var(--red);
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    margin-bottom: 0.5rem;
+    display: block;
+  }
+  .section-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(3rem, 8vw, 6rem);
+    line-height: 0.9;
+    color: var(--white);
+    margin-bottom: 1.5rem;
+  }
+  .section-title em {
+    color: var(--red);
+    font-style: normal;
+  }
+
+  /* ─── MENU SECTION ─── */
+  .menu-section {
+    background: var(--smoke);
+    position: relative;
+    overflow: hidden;
+  }
+  .menu-section::before {
+    content: '';
+    position: absolute;
+    right: -60px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 600px;
+    height: 600px;
+    background: url('img/watermark-menu.png') center center / contain no-repeat;
+    opacity: 0.06;
+    pointer-events: none;
+    z-index: 0;
+  }
+  .menu-section .container {
+    position: relative;
+    z-index: 1;
+  }
+
+  .menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2px;
+    margin-top: 3rem;
+  }
+
+  .menu-card {
+    background: var(--black);
+    padding: 2rem 1.8rem;
+    position: relative;
+    overflow: hidden;
+    border-left: 4px solid transparent;
+    transition: border-color 0.2s, transform 0.2s;
+    cursor: pointer;
+  }
+  .menu-card:hover {
+    border-left-color: var(--red);
+    transform: translateX(4px);
+  }
+  .menu-card:hover .card-bg { opacity: 1; }
+
+  .card-bg {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(208,0,0,0.05) 0%, transparent 60%);
+    opacity: 0;
+    transition: opacity 0.3s;
+    pointer-events: none;
+  }
+
+  .card-emoji {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    display: block;
+    filter: drop-shadow(0 0 8px rgba(208,0,0,0.4));
+  }
+
+  .card-name {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 2rem;
+    color: var(--white);
+    letter-spacing: 1px;
+    line-height: 1;
+  }
+
+  .card-desc {
+    font-size: 0.85rem;
+    color: rgba(245,240,232,0.5);
+    margin-top: 0.5rem;
+    line-height: 1.5;
+    letter-spacing: 0.3px;
+  }
+
+  .card-prices {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1.2rem;
+    flex-wrap: wrap;
+  }
+
+  .price-tag {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 0.95rem;
+    color: var(--gold);
+    background: rgba(255,184,0,0.1);
+    padding: 0.2rem 0.7rem;
+    letter-spacing: 1px;
+  }
+
+  /* ─── SAUCE SECTION ─── */
+  .sauce-section {
+    background: var(--black);
+    text-align: center;
+  }
+
+  .sauce-wheel {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 3rem;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .sauce-chip {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1rem;
+    letter-spacing: 2px;
+    padding: 0.6rem 1.4rem;
+    border: 2px solid;
+    cursor: pointer;
+    transition: all 0.2s;
+    position: relative;
+    overflow: hidden;
+  }
+  .sauce-chip::after {
+    content: attr(data-heat);
+    position: absolute;
+    right: 6px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 0.7rem;
+  }
+  .sauce-chip:hover { transform: scale(1.08) rotate(-1deg); }
+
+  .sauce-chip.mild    { border-color: #ffb800; color: #ffb800; }
+  .sauce-chip.medium  { border-color: #ff7700; color: #ff7700; }
+  .sauce-chip.hot     { border-color: #ff3300; color: #ff3300; }
+  .sauce-chip.atomic  { border-color: #cc0000; color: #cc0000; animation: shake 0.5s ease-in-out infinite; }
+
+  .sauce-chip.mild:hover   { background: #ffb800; color: var(--black); }
+  .sauce-chip.medium:hover { background: #ff7700; color: var(--black); }
+  .sauce-chip.hot:hover    { background: #ff3300; color: var(--white); }
+  .sauce-chip.atomic:hover { background: #cc0000; color: var(--white); animation: none; }
+
+  @keyframes shake {
+    0%, 100% { transform: rotate(0); }
+    25%       { transform: rotate(-1deg); }
+    75%       { transform: rotate(1deg); }
+  }
+
+  /* ─── HOURS SECTION ─── */
+  .hours-section {
+    background: var(--black);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hours-section::before {
+    content: 'OPEN';
+    position: absolute;
+    top: -1rem;
+    right: -1rem;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 14rem;
+    color: rgba(208,0,0,0.04);
+    pointer-events: none;
+    line-height: 1;
+  }
+
+  .hours-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    margin-top: 3rem;
+    align-items: start;
+  }
+
+  /* Live clock */
+  .hours-clock-block {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.2rem;
+  }
+
+  .live-clock {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(3.5rem, 8vw, 6rem);
+    color: var(--white);
+    letter-spacing: -2px;
+    line-height: 1;
+    position: relative;
+  }
+
+  .live-clock .colon {
+    color: var(--red);
+    animation: blink 1s step-end infinite;
+  }
+  @keyframes blink {
+    0%, 100% { opacity: 1; }
+    50%       { opacity: 0; }
+  }
+
+  .live-date {
+    font-family: 'Oswald', sans-serif;
+    font-size: 0.85rem;
+    letter-spacing: 4px;
+    color: rgba(245,240,232,0.4);
+    text-transform: uppercase;
+  }
+
+  .status-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.3rem;
+    letter-spacing: 3px;
+    padding: 0.5rem 1.4rem;
+    clip-path: polygon(6px 0%, 100% 0%, calc(100% - 6px) 100%, 0% 100%);
+    transition: background 0.4s, color 0.4s;
+  }
+
+  .status-badge.open {
+    background: #1a3a1a;
+    color: #4cff7a;
+    border: 2px solid #4cff7a;
+  }
+  .status-badge.closed {
+    background: #3a1a1a;
+    color: var(--red);
+    border: 2px solid var(--red);
+  }
+
+  .status-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+  .open .status-dot {
+    background: #4cff7a;
+    box-shadow: 0 0 8px #4cff7a;
+    animation: dot-pulse 1.5s ease-in-out infinite;
+  }
+  .closed .status-dot {
+    background: var(--red);
+    box-shadow: 0 0 8px var(--red);
+  }
+  @keyframes dot-pulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50%       { opacity: 0.5; transform: scale(0.7); }
+  }
+
+  .todays-hours {
+    margin-top: 0.5rem;
+  }
+  .todays-hours-label {
+    font-family: 'Permanent Marker', cursive;
+    font-size: 0.9rem;
+    color: var(--gold);
+    letter-spacing: 2px;
+    margin-bottom: 0.3rem;
+  }
+  .todays-hours-time {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.8rem;
+    color: var(--white);
+    letter-spacing: 2px;
+  }
+
+  /* Hours table */
+  .hours-table {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .hours-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0;
+    border-bottom: 1px solid rgba(245,240,232,0.06);
+    position: relative;
+    transition: background 0.2s;
+  }
+  .hours-row:last-child { border-bottom: none; }
+
+  .hours-row.today {
+    padding-left: 1rem;
+    margin-left: -1rem;
+    margin-right: -1rem;
+    padding-right: 1rem;
+    background: rgba(208,0,0,0.08);
+    border-left: 3px solid var(--red);
+  }
+
+  .hours-row.today .day-name {
+    color: var(--white);
+    font-size: 1.1rem;
+  }
+
+  .hours-row.today .day-time {
+    color: var(--gold);
+  }
+
+  .day-name {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1rem;
+    color: rgba(245,240,232,0.45);
+    letter-spacing: 2px;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+  }
+
+  .today-tag {
+    font-family: 'Permanent Marker', cursive;
+    font-size: 0.65rem;
+    color: var(--red);
+    background: rgba(208,0,0,0.15);
+    padding: 0.1rem 0.5rem;
+    letter-spacing: 1px;
+    border-radius: 2px;
+  }
+
+  .day-time {
+    font-family: 'Oswald', sans-serif;
+    font-weight: 700;
+    font-size: 0.9rem;
+    color: rgba(245,240,232,0.5);
+    letter-spacing: 1px;
+  }
+
+  .day-time.closed-text {
+    color: rgba(208,0,0,0.5);
+    font-style: italic;
+  }
+
+  /* ─── MISSION SECTION ─── */
+  .mission-section {
+    background: var(--red);
+    position: relative;
+    overflow: hidden;
+  }
+  .mission-section::before {
+    content: '"';
+    position: absolute;
+    top: -2rem;
+    left: -1rem;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 20rem;
+    color: rgba(0,0,0,0.15);
+    line-height: 1;
+    pointer-events: none;
+  }
+
+  .mission-inner {
+    max-width: 700px;
+    position: relative;
+    z-index: 2;
+  }
+
+  .mission-quote {
+    font-family: 'Permanent Marker', cursive;
+    font-size: clamp(1.4rem, 4vw, 2.4rem);
+    color: var(--white);
+    line-height: 1.4;
+    margin-bottom: 2rem;
+  }
+
+  .mission-creds {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.1rem;
+    letter-spacing: 4px;
+    color: rgba(245,240,232,0.7);
+  }
+
+  .mission-verse {
+    font-family: 'Oswald', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--gold);
+    margin-top: 0.5rem;
+    letter-spacing: 3px;
+  }
+
+  /* ─── DEALS SECTION ─── */
+  .deals-section {
+    background: var(--smoke);
+    position: relative;
+    overflow: hidden;
+  }
+  .deals-section::before {
+    content: '';
+    position: absolute;
+    right: -40px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 420px;
+    height: 420px;
+    background: url('img/watermark-deals.png') center center / contain no-repeat;
+    opacity: 0.08;
+    pointer-events: none;
+    z-index: 0;
+  }
+  .deals-section .container {
+    position: relative;
+    z-index: 1;
+  }
+
+  .deals-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+    margin-top: 3rem;
+  }
+
+  .deal-card {
+    border: 2px solid rgba(245,240,232,0.1);
+    padding: 2rem 1.5rem;
+    text-align: center;
+    position: relative;
+    transition: border-color 0.2s, background 0.2s;
+  }
+  .deal-card:hover {
+    border-color: var(--red);
+    background: rgba(208,0,0,0.05);
+  }
+
+  .deal-number {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 5rem;
+    color: rgba(208,0,0,0.2);
+    line-height: 1;
+    position: absolute;
+    top: 0.5rem;
+    right: 1rem;
+  }
+
+  .deal-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.6rem;
+    color: var(--white);
+    letter-spacing: 1px;
+    line-height: 1;
+    margin-bottom: 0.5rem;
+  }
+
+  .deal-desc {
+    font-size: 0.8rem;
+    color: rgba(245,240,232,0.5);
+    line-height: 1.5;
+  }
+
+  .deal-price {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 2.5rem;
+    color: var(--gold);
+    margin-top: 1rem;
+    display: block;
+  }
+
+  /* ─── FOOTER ─── */
+  footer {
+    background: #050505;
+    padding: 3rem 2rem;
+    text-align: center;
+    border-top: 2px solid rgba(208,0,0,0.3);
+  }
+
+  .footer-logo {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 3rem;
+    color: var(--red);
+    letter-spacing: -1px;
+    line-height: 1;
+  }
+
+  .footer-sub {
+    font-family: 'Oswald', sans-serif;
+    font-size: 0.85rem;
+    letter-spacing: 5px;
+    color: rgba(245,240,232,0.35);
+    text-transform: uppercase;
+    margin-top: 0.3rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .footer-blessing {
+    font-family: 'Permanent Marker', cursive;
+    font-size: 1.2rem;
+    color: var(--gold);
+    margin-top: 1.5rem;
+  }
+
+  .container { max-width: 1100px; margin: 0 auto; }
+
+  /* ─── HEAT METER ─── */
+  .heat-meter {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 1.5rem;
+    justify-content: center;
+  }
+  .heat-label {
+    font-family: 'Oswald', sans-serif;
+    font-size: 0.75rem;
+    letter-spacing: 3px;
+    color: rgba(245,240,232,0.4);
+    text-transform: uppercase;
+  }
+  .heat-bar {
+    flex: 1;
+    max-width: 200px;
+    height: 4px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 2px;
+    position: relative;
+    overflow: hidden;
+  }
+  .heat-fill {
+    position: absolute;
+    left: 0; top: 0; bottom: 0;
+    background: linear-gradient(to right, #ffb800, #ff4400, #cc0000);
+    border-radius: 2px;
+    animation: heat-pulse 2s ease-in-out infinite;
+  }
+  @keyframes heat-pulse {
+    0%, 100% { opacity: 0.8; }
+    50%       { opacity: 1; }
+  }
+
+  /* ─── RESPONSIVE ─── */
+  @media (max-width: 700px) {
+    .hours-layout {
+      grid-template-columns: 1fr;
+      gap: 2.5rem;
+    }
+    .menu-grid { grid-template-columns: 1fr; }
+    .deals-grid { grid-template-columns: 1fr 1fr; }
+    footer { padding: 2rem 1.5rem; }
+  }
+
+  /* ─── GALLERY ─── */
+  .gallery-section {
+    background: var(--black);
+    position: relative;
+  }
+
+  .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 240px 240px;
+    gap: 4px;
+    margin-top: 3rem;
+  }
+
+  .gallery-wide {
+    grid-column: span 2;
+  }
+
+  .gallery-item {
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+  }
+
+  .gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+    display: block;
+  }
+
+  .gallery-item:hover img {
+    transform: scale(1.07);
+  }
+
+  .gallery-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(208,0,0,0.75) 0%, transparent 60%);
+    opacity: 0;
+    transition: opacity 0.3s;
+    display: flex;
+    align-items: flex-end;
+    padding: 1rem;
+  }
+
+  .gallery-item:hover .gallery-overlay {
+    opacity: 1;
+  }
+
+  .gallery-overlay span {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.3rem;
+    color: var(--white);
+    letter-spacing: 2px;
+  }
+
+  /* Lightbox */
+  .lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.93);
+    z-index: 10000;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+  }
+  .lightbox.active { display: flex; }
+
+  .lightbox img {
+    max-width: 90vw;
+    max-height: 78vh;
+    object-fit: contain;
+    border: 3px solid var(--red);
+    box-shadow: 0 0 40px rgba(208,0,0,0.4);
+  }
+
+  .lb-caption {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.4rem;
+    color: var(--gold);
+    letter-spacing: 3px;
+    margin-top: 1rem;
+  }
+
+  .lb-close {
+    position: absolute;
+    top: 1.5rem; right: 1.5rem;
+    background: var(--red);
+    color: var(--white);
+    border: none;
+    font-size: 1.4rem;
+    width: 44px; height: 44px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-family: 'Oswald', sans-serif;
+    font-weight: 700;
+    z-index: 10001;
+  }
+
+  .lb-prev, .lb-next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(208,0,0,0.7);
+    color: var(--white);
+    border: none;
+    font-size: 3rem;
+    width: 54px; height: 54px;
+    cursor: pointer;
+    font-family: 'Bebas Neue', sans-serif;
+    z-index: 10001;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+  }
+  .lb-prev { left: 1rem; }
+  .lb-next { right: 1rem; }
+  .lb-prev:hover, .lb-next:hover { background: var(--red); }
+
+  @media (max-width: 700px) {
+    .gallery-grid {
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: auto;
+    }
+    .gallery-wide { grid-column: span 2; }
+  }
+
+
+  /* ─── REVIEWS ─── */
+  .reviews-section {
+    background: var(--smoke);
+    position: relative;
+    overflow: hidden;
+  }
+  .reviews-section::before {
+    content: '★★★★★';
+    position: absolute;
+    top: -1rem;
+    left: -1rem;
+    font-size: 10rem;
+    color: rgba(255,184,0,0.04);
+    pointer-events: none;
+    line-height: 1;
+    letter-spacing: -10px;
+  }
+
+  .reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+    margin-top: 3rem;
+  }
+
+  .review-card {
+    background: var(--black);
+    border: 1px solid rgba(245,240,232,0.07);
+    border-left: 4px solid var(--gold);
+    padding: 1.8rem;
+    position: relative;
+    transition: transform 0.2s, border-color 0.2s;
+  }
+  .review-card:hover {
+    transform: translateY(-4px);
+    border-left-color: var(--red);
+  }
+
+  .review-stars {
+    color: var(--gold);
+    font-size: 1.1rem;
+    letter-spacing: 2px;
+    margin-bottom: 0.8rem;
+  }
+
+  .review-text {
+    font-family: 'Oswald', sans-serif;
+    font-size: 0.9rem;
+    color: rgba(245,240,232,0.75);
+    line-height: 1.6;
+    font-style: italic;
+    margin-bottom: 1.2rem;
+  }
+
+  .review-author {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1rem;
+    color: var(--white);
+    letter-spacing: 2px;
+  }
+
+  .review-source {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-family: 'Oswald', sans-serif;
+    font-size: 0.72rem;
+    letter-spacing: 2px;
+    color: rgba(245,240,232,0.35);
+    text-transform: uppercase;
+    margin-top: 0.3rem;
+  }
+
+  .source-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+  .google-dot { background: #4285F4; }
+  .yelp-dot   { background: #D32323; }
+
+  .reviews-cta {
+    display: flex;
+    gap: 1rem;
+    margin-top: 3rem;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .review-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1rem;
+    letter-spacing: 2px;
+    padding: 0.7rem 1.6rem;
+    text-decoration: none;
+    clip-path: polygon(6px 0%,100% 0%,calc(100% - 6px) 100%,0% 100%);
+    transition: opacity 0.2s, transform 0.15s;
+  }
+  .review-btn:hover { opacity: 0.85; transform: translateY(-2px); }
+  .review-btn-google { background: #4285F4; color: #fff; }
+  .review-btn-yelp   { background: #D32323; color: #fff; }
+
+</style>
+
+<!-- Le dice a Google que esto es un restaurante, con direccion, telefono y horario.
+     Ayuda a salir en busquedas tipo "wings near me" y en Google Maps.
+     Cambia la URL cuando tengas el dominio real. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "D Wings & Ribs",
+  "image": "https://dwingsusa.com/img/original-wings.jpg",
+  "logo": "https://dwingsusa.com/img/logo.jpg",
+  "url": "https://dwingsusa.com/",
+  "telephone": "+1-619-546-6789",
+  "email": "info@dwingsusa.com",
+  "priceRange": "$$",
+  "servesCuisine": ["American", "Barbecue", "Chicken Wings"],
+  "foundingDate": "2017",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "36 N Euclid Ave Ste F",
+    "addressLocality": "National City",
+    "addressRegion": "CA",
+    "postalCode": "91950",
+    "addressCountry": "US"
+  },
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+    "opens": "11:00",
+    "closes": "21:00"
+  }],
+  "acceptsReservations": "False",
+  "hasMenu": "https://order.spoton.com/BL-7952-145C-2973",
+  "sameAs": [
+    "https://www.instagram.com/dwingsnribsnc",
+    "https://www.facebook.com/dwingsnribs"
+  ]
+}
+</script>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="flame-bg">
+    <div class="flame"></div><div class="flame"></div><div class="flame"></div>
+    <div class="flame"></div><div class="flame"></div><div class="flame"></div>
+    <div class="flame"></div><div class="flame"></div><div class="flame"></div>
+    <div class="flame"></div>
+  </div>
+
+  <img src="img/logo.jpg" fetchpriority="high" decoding="async" alt="D Wings &amp; Ribs Logo" style="width:150px;height:150px;border-radius:50%;object-fit:cover;margin-bottom:1.5rem;animation:pulse-badge 2.5s ease-in-out infinite;box-shadow:0 0 40px rgba(208,0,0,0.5);">
+
+  <h1 class="hero-title">
+    EAT LIKE
+    <span>A VIKING.</span>
+  </h1>
+  <p class="hero-sub">Never Frozen. Always Fired Up. 🔥</p>
+  <p class="hero-tagline">Wings · Ribs · Chipotle Fries · Tenders</p>
+
+  <div class="hero-cta">
+    <a href="#menu" class="btn btn-primary">SEE THE MENU</a>
+    <a href="#deals" class="btn btn-outline">MEAL DEALS</a>
+    <a href="#hours" class="btn btn-outline">HOURS</a>
+    <div style="display:flex;flex-direction:column;align-items:center;gap:0.3rem;">
+      <span style="font-family:'Permanent Marker',cursive;font-size:0.75rem;color:var(--white);letter-spacing:3px;text-transform:uppercase;">🍗 Order Now</span>
+      <a href="https://order.spoton.com/BL-7952-145C-2973" target="_blank" class="btn btn-primary">ORDER ONLINE</a>
+    </div>
+    <div style="display:flex;flex-direction:column;align-items:center;gap:0.4rem;">
+      <a href="tel:6195466789" style="font-family:'Bebas Neue',sans-serif;font-size:1.1rem;color:var(--black);background:var(--gold);padding:0.4rem 1.6rem;letter-spacing:4px;text-decoration:none;clip-path:polygon(6px 0%,100% 0%,calc(100% - 6px) 100%,0% 100%);animation:pulse-badge 1.2s ease-in-out infinite;box-shadow:0 0 20px rgba(255,184,0,0.6);">📞 CALL NOW</a>
+      <a href="tel:6195466789" class="btn btn-primary" style="background:var(--gold);box-shadow:0 0 25px rgba(255,184,0,0.5), 4px 4px 0 #a07800;font-size:1.8rem;padding:1.1rem 3rem;color:var(--black);font-weight:900;">(619) 546-6789</a>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-strip">
+  <div class="marquee-inner">
+    <span>NEVER FROZEN</span><span class="dot">★</span>
+    <span>ALWAYS FIRED UP</span><span class="dot">★</span>
+    <span>WINGS</span><span class="dot">★</span>
+    <span>12 SIGNATURE SAUCES</span><span class="dot">★</span>
+    <span>BABY BACK RIBS</span><span class="dot">★</span>
+    <span>CHIPOTLE FRIES</span><span class="dot">★</span>
+    <span>PULLED PORK SANDWICH</span><span class="dot">★</span>
+    <span>DO THE IMPOSSIBLE</span><span class="dot">★</span>
+    <span>PHIL 4:13</span><span class="dot">★</span>
+    <span>NEVER FROZEN</span><span class="dot">★</span>
+    <span>ALWAYS FIRED UP</span><span class="dot">★</span>
+    <span>WINGS</span><span class="dot">★</span>
+    <span>12 SIGNATURE SAUCES</span><span class="dot">★</span>
+    <span>BABY BACK RIBS</span><span class="dot">★</span>
+    <span>CHIPOTLE FRIES</span><span class="dot">★</span>
+    <span>PULLED PORK SANDWICH</span><span class="dot">★</span>
+    <span>DO THE IMPOSSIBLE</span><span class="dot">★</span>
+    <span>PHIL 4:13</span><span class="dot">★</span>
+  </div>
+</div>
+
+<!-- MENU -->
+<section class="menu-section" id="menu">
+  <div class="container">
+    <span class="section-label">What We Serve</span>
+    <h2 class="section-title">THE <em>REAL</em><br>DEAL MENU</h2>
+
+    <div class="menu-grid">
+
+      <div class="menu-card">
+        <div class="card-bg"></div>
+        <img src="img/chipotle-fries.jpg" loading="lazy" decoding="async" alt="Chipotle Fries" style="width:100%;height:180px;object-fit:cover;border-radius:4px;margin-bottom:1rem;display:block;">
+        <div class="card-name">CHIPOTLE FRIES</div>
+        <p class="card-desc">French fries smothered in our signature NYB chipotle ranch sauce. Choose Buffalo Chicken, Pulled Pork, or Carnitas.</p>
+        <div class="card-prices">
+          <span class="price-tag">SMALL</span>
+          <span class="price-tag">MEDIUM</span>
+          <span class="price-tag">LARGE</span>
+          <span class="price-tag">FAMILY</span>
+          <span class="price-tag">XTRA FAMILY</span>
+        </div>
+      </div>
+
+      <div class="menu-card">
+        <div class="card-bg"></div>
+        <img src="img/original-wings.jpg" loading="lazy" decoding="async" alt="Original Wings" style="width:100%;height:180px;object-fit:cover;border-radius:4px;margin-bottom:1rem;display:block;">
+        <div class="card-name">ORIGINAL WINGS</div>
+        <p class="card-desc">Never frozen. Coated in our signature rub, baked 25 min &amp; flash fried to crispy glory. Also available boneless.</p>
+        <div class="card-prices">
+          <span class="price-tag">5 PCS</span>
+          <span class="price-tag">10 PCS</span>
+          <span class="price-tag">15 PCS</span>
+          <span class="price-tag">20 PCS</span>
+          <span class="price-tag">25 PCS</span>
+        </div>
+      </div>
+
+      <div class="menu-card">
+        <div class="card-bg"></div>
+        <img src="img/chicken-tenders.jpg" loading="lazy" decoding="async" alt="Chicken Tenders" style="width:100%;height:180px;object-fit:cover;border-radius:4px;margin-bottom:1rem;display:block;">
+        <div class="card-name">CHICKEN TENDERS</div>
+        <p class="card-desc">All-white tenderloins hand breaded in a homestyle flour dredge. No shortcuts, no frozen nonsense.</p>
+        <div class="card-prices">
+          <span class="price-tag">5 PCS</span>
+          <span class="price-tag">10 PCS</span>
+          <span class="price-tag">15 PCS</span>
+          <span class="price-tag">20 PCS</span>
+          <span class="price-tag">25 PCS</span>
+        </div>
+      </div>
+
+      <div class="menu-card">
+        <div class="card-bg"></div>
+        <img src="img/baby-back-ribs.jpg" loading="lazy" decoding="async" alt="Baby Back Ribs" style="width:100%;height:180px;object-fit:cover;border-radius:4px;margin-bottom:1rem;display:block;">
+        <div class="card-name">BABY BACK RIBS</div>
+        <p class="card-desc">Never frozen. Oven braised, patted with our signature rub &amp; glazed with Memphis style BBQ sauce.</p>
+        <div class="card-prices">
+          <span class="price-tag">1/4 RACK</span>
+          <span class="price-tag">1/2 RACK</span>
+          <span class="price-tag">FULL RACK</span>
+        </div>
+      </div>
+
+      <div class="menu-card">
+        <div class="card-bg"></div>
+        <img src="img/pulled-pork-sandwich.jpg" loading="lazy" decoding="async" alt="Pull Pork Sandwich" style="width:100%;height:180px;object-fit:cover;border-radius:4px;margin-bottom:1rem;display:block;">
+        <div class="card-name">PULL PORK SANDWICH</div>
+        <p class="card-desc">Oven roasted with Memphis style BBQ marinade, topped with our apple coleslaw on a brioche bun.</p>
+      </div>
+
+      <div class="menu-card">
+        <div class="card-bg"></div>
+        <img src="img/chicken-sandwich.jpg" loading="lazy" decoding="async" alt="Chicken Sandwich" style="width:100%;height:180px;object-fit:cover;border-radius:4px;margin-bottom:1rem;display:block;">
+        <div class="card-name">CHICKEN SANDWICH</div>
+        <p class="card-desc">Crispy hand-breaded chicken on a toasted brioche bun, topped with your choice of sauce, lettuce &amp; pickles.</p>
+      </div>
+
+      <div class="menu-card">
+        <div class="card-bg"></div>
+                <img src="img/burger.jpg" loading="lazy" decoding="async" alt="1/2 Lb Burger" style="width:100%;height:180px;object-fit:cover;border-radius:4px;margin-bottom:1rem;display:block;">
+        <div class="card-name">1/2 LB BURGER</div>
+        <p class="card-desc">A half-pound of fresh, never frozen beef. Stacked with lettuce, tomato, onion &amp; cheese on a toasted brioche bun. Your way, every time.</p>
+      </div>
+
+      <div class="menu-card">
+        <div class="card-bg"></div>
+        <div class="card-name">WRAPS</div>
+        <p class="card-desc">Your favorite flavors wrapped up. Choose from Buffalo Chicken, Pulled Pork, or Grilled Chicken — loaded with lettuce, tomato &amp; your sauce of choice in a toasted flour tortilla.</p>
+      </div>
+
+      <div class="menu-card" style="padding-bottom:1.5rem;">
+        <div class="card-bg"></div>
+        <div class="card-name" style="margin-bottom:1rem;">SALADS</div>
+        <div style="margin-bottom:1rem;">
+          <div style="font-family:'Bebas Neue',sans-serif;font-size:1rem;color:var(--red);letter-spacing:1px;">BUFFALO SALAD</div>
+          <p class="card-desc">Crisp lettuce, tomatoes, carrots, celery, corn, blue cheese &amp; buffalo chicken.</p>
+        </div>
+        <div>
+          <img src="img/salad.jpg" loading="lazy" decoding="async" alt="Caesar Salad" style="width:100%;height:160px;object-fit:cover;border-radius:4px;display:block;margin-bottom:0.4rem;">
+          <img src="img/caesar-salad.jpg" loading="lazy" decoding="async" alt="Caesar Salad" style="width:100%;height:160px;object-fit:cover;border-radius:4px;display:block;margin-bottom:0.4rem;">
+          <div style="font-family:'Bebas Neue',sans-serif;font-size:1rem;color:var(--red);letter-spacing:1px;">CAESAR SALAD</div>
+          <p class="card-desc">Classic romaine, parmesan, croutons &amp; Caesar dressing.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- SIDES &amp; APPETIZERS -->
+<section style="background:var(--black);padding:5rem 2rem;position:relative;overflow:hidden;">
+  <div class="container" style="position:relative;z-index:1;">
+    <span class="section-label">Starters &amp; Extras</span>
+    <h2 class="section-title">SIDES &amp; <em>APPETIZERS</em></h2>
+
+    <div class="menu-grid">
+
+      <div class="menu-card">
+        <div class="card-bg"></div>
+        <img src="img/breadsticks.jpg" loading="lazy" decoding="async" alt="Breadsticks" style="width:100%;height:180px;object-fit:cover;border-radius:4px;margin-bottom:1rem;display:block;">
+        <div class="card-name">BREADSTICKS</div>
+        <p class="card-desc">Warm, golden breadsticks baked fresh. Perfect for dipping in your favorite sauce.</p>
+      </div>
+
+      <div class="menu-card">
+        <div class="card-bg"></div>
+        <span class="card-emoji">🥒</span>
+        <div class="card-name">FRESH VEGGIES</div>
+        <p class="card-desc">Crisp celery and carrots served with your choice of ranch or blue cheese dressing.</p>
+      </div>
+
+      <div class="menu-card">
+        <div class="card-bg"></div>
+        <span class="card-emoji">🍟</span>
+        <div class="card-name">FRENCH FRIES</div>
+        <p class="card-desc">Classic golden fries, crispy on the outside, fluffy on the inside. The perfect side.</p>
+      </div>
+
+      <div class="menu-card">
+        <div class="card-bg"></div>
+        <span class="card-emoji">🧅</span>
+        <div class="card-name">ONION RINGS</div>
+        <p class="card-desc">Thick-cut onion rings hand-battered and fried to golden perfection.</p>
+      </div>
+
+      <div class="menu-card">
+        <div class="card-bg"></div>
+        <span class="card-emoji">🥗</span>
+        <div class="card-name">COLESLAW</div>
+        <p class="card-desc">Our house-made apple coleslaw — sweet, creamy and refreshing. The perfect complement to any meal.</p>
+      </div>
+
+      <div class="menu-card">
+        <div class="card-bg"></div>
+        <span class="card-emoji">🥤</span>
+        <div class="card-name">DRINKS</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery-section" id="gallery">
+  <div class="container">
+    <span class="section-label">Fresh Off The Grill</span>
+    <h2 class="section-title">THE <em>FOOD</em></h2>
+
+    <div class="gallery-grid">
+      <div class="gallery-item gallery-wide" onclick="openLightbox(0)">
+        <img src="img/original-wings.jpg" loading="lazy" decoding="async" alt="Original Wings">
+        <div class="gallery-overlay"><span>ORIGINAL WINGS</span></div>
+      </div>
+      <div class="gallery-item" onclick="openLightbox(1)">
+        <img src="img/baby-back-ribs-2.jpg" loading="lazy" decoding="async" alt="Baby Back Ribs">
+        <div class="gallery-overlay"><span>BABY BACK RIBS</span></div>
+      </div>
+      <div class="gallery-item" onclick="openLightbox(2)">
+        <img src="img/chicken-tenders.jpg" loading="lazy" decoding="async" alt="Chicken Tenders">
+        <div class="gallery-overlay"><span>CHICKEN TENDERS</span></div>
+      </div>
+      <div class="gallery-item" onclick="openLightbox(3)">
+        <img src="img/chipotle-fries.jpg" loading="lazy" decoding="async" alt="Chipotle Fries">
+        <div class="gallery-overlay"><span>CHIPOTLE FRIES</span></div>
+      </div>
+      <div class="gallery-item" onclick="openLightbox(4)">
+        <img src="img/pulled-pork-sandwich.jpg" loading="lazy" decoding="async" alt="Pull Pork Sandwich">
+        <div class="gallery-overlay"><span>PULL PORK SANDWICH</span></div>
+      </div>
+      <div class="gallery-item" onclick="openLightbox(5)">
+        <img src="img/salad.jpg" loading="lazy" decoding="async" alt="Buffalo Salad">
+        <div class="gallery-overlay"><span>BUFFALO SALAD</span></div>
+      </div>
+
+      <div class="gallery-item" onclick="openLightbox(6)">
+        <img src="img/eat-like-a-viking.jpg" loading="lazy" decoding="async" alt="D Wings &amp; Ribs Experience">
+        <div class="gallery-overlay"><span>EAT LIKE A VIKING</span></div>
+      </div>
+      <div class="gallery-item" onclick="openLightbox(7)">
+        <img src="img/viking-mascot.png" loading="lazy" decoding="async" alt="D Viking Mascot" style="object-fit:contain;background:#111;">
+        <div class="gallery-overlay"><span>THE VIKING</span></div>
+      </div>
+      <div class="gallery-item" onclick="openLightbox(8)">
+        <img src="img/logo-red.png" loading="lazy" decoding="async" alt="D Wings &amp; Ribs Logo Red" style="object-fit:contain;background:#111;">
+        <div class="gallery-overlay"><span>D WINGS &amp; RIBS</span></div>
+      </div>
+
+      <div class="gallery-item" onclick="openLightbox(9)">
+        <img src="img/chipotle-fries-box.jpg" loading="lazy" decoding="async" alt="Chipotle Fries Box">
+        <div class="gallery-overlay"><span>CHIPOTLE FRIES</span></div>
+      </div>
+      <div class="gallery-item" onclick="openLightbox(10)">
+        <img src="img/family-fries.jpg" loading="lazy" decoding="async" alt="Family Chipotle Fries">
+        <div class="gallery-overlay"><span>FAMILY FRIES</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <button class="lb-close" onclick="closeLightbox()">✕</button>
+    <button class="lb-prev" onclick="event.stopPropagation();moveLight(-1)">&#8249;</button>
+    <img id="lb-img" src="" alt="">
+    <div id="lb-caption" class="lb-caption"></div>
+    <button class="lb-next" onclick="event.stopPropagation();moveLight(1)">&#8250;</button>
+  </div>
+</section>
+
+<!-- DEALS -->
+<section class="deals-section" id="deals">
+  <div class="container">
+    <span class="section-label">Feed the Crew</span>
+    <h2 class="section-title">MEAL <em>DEALS</em></h2>
+    <p style="color: rgba(245,240,232,0.5); font-size: 0.9rem; letter-spacing: 1px;">All meals include soda, fresh veggies, dressing &amp; your choice of fries or breadsticks.</p>
+
+    <div class="deals-grid">
+
+      <div class="deal-card">
+        <span class="deal-number">1</span>
+        <div class="deal-title">1/4 RIB</div>
+        <p class="deal-desc">Memphis glazed baby backs with all the fixings</p>
+      </div>
+
+      <div class="deal-card">
+        <span class="deal-number">2</span>
+        <div class="deal-title">5 WINGS</div>
+        <p class="deal-desc">Choose any sauce from our legendary lineup</p>
+      </div>
+
+      <div class="deal-card">
+        <span class="deal-number">3</span>
+        <div class="deal-title">5 BONELESS</div>
+        <p class="deal-desc">All the flavor, none of the bones. Easy mode.</p>
+      </div>
+
+      <div class="deal-card">
+        <span class="deal-number">4</span>
+        <div class="deal-title">4 TENDERS</div>
+        <p class="deal-desc">Hand breaded fresh tenderloins, your sauce</p>
+      </div>
+
+      <div class="deal-card">
+        <span class="deal-number">5</span>
+        <div class="deal-title">PULL PORK SANDWICH</div>
+        <p class="deal-desc">Brioche buns, pulled pork, apple slaw. Chef's kiss.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- HOURS -->
+<section class="hours-section" id="hours">
+  <div class="container">
+    <span class="section-label">Find Us</span>
+    <h2 class="section-title">WE'RE <em>OPEN</em><br>COME GET IT.</h2>
+
+    <div class="hours-layout">
+
+      <!-- Left: live clock + status -->
+      <div class="hours-clock-block">
+        <div>
+          <div class="live-date" id="live-date">MONDAY · MAY 4</div>
+          <div class="live-clock">
+            <span id="clock-h">--</span><span class="colon">:</span><span id="clock-m">--</span><span class="colon">:</span><span id="clock-s">--</span>
+            <span id="clock-ampm" style="font-size:0.45em; letter-spacing:4px; color: rgba(245,240,232,0.4); margin-left:0.3rem;"></span>
+          </div>
+        </div>
+
+        <div id="status-badge" class="status-badge open">
+          <span class="status-dot"></span>
+          <span id="status-text">OPEN NOW</span>
+        </div>
+
+        <div class="todays-hours">
+          <div class="todays-hours-label">Today's Hours</div>
+          <div class="todays-hours-time" id="todays-time">--:-- – --:--</div>
+        </div>
+
+        <div style="margin-top:1rem;">
+          <div style="font-family:'Permanent Marker',cursive; font-size:0.85rem; color:var(--gold); margin-bottom:0.4rem;">Find Us</div>
+          <div style="font-family:'Oswald',sans-serif; font-size:0.95rem; color:rgba(245,240,232,0.55); letter-spacing:1px; line-height:1.7;">
+            <a href="https://maps.google.com/?q=36+N+Euclid+Ave+Ste+F,+National+City,+CA+91950"
+               target="_blank" rel="noopener"
+               style="color:rgba(245,240,232,0.75);text-decoration:none;border-bottom:1px dotted rgba(245,240,232,0.3);">
+              36 N Euclid Ave Ste F<br>
+              National City, CA 91950
+            </a><br>
+            <a href="tel:6195466789" style="color:var(--red);text-decoration:none;">(619) 546-6789</a>
+          </div>
+
+          <div style="margin-top:0.9rem;display:flex;gap:0.6rem;flex-wrap:wrap;">
+            <a href="https://maps.google.com/?q=36+N+Euclid+Ave+Ste+F,+National+City,+CA+91950"
+               target="_blank" rel="noopener"
+               style="display:inline-flex;align-items:center;gap:0.4rem;font-family:'Bebas Neue',sans-serif;font-size:1rem;letter-spacing:2px;color:var(--black);background:var(--gold);padding:0.5rem 1.2rem;text-decoration:none;clip-path:polygon(6px 0%,100% 0%,calc(100% - 6px) 100%,0% 100%);">
+              📍 GET DIRECTIONS
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: weekly schedule -->
+      <div class="hours-table" id="hours-table">
+        <div class="hours-row" data-day="1">
+          <span class="day-name">MONDAY</span>
+          <span class="day-time">11:00 AM – 9:00 PM</span>
+        </div>
+        <div class="hours-row" data-day="2">
+          <span class="day-name">TUESDAY</span>
+          <span class="day-time">11:00 AM – 9:00 PM</span>
+        </div>
+        <div class="hours-row" data-day="3">
+          <span class="day-name">WEDNESDAY</span>
+          <span class="day-time">11:00 AM – 9:00 PM</span>
+        </div>
+        <div class="hours-row" data-day="4">
+          <span class="day-name">THURSDAY</span>
+          <span class="day-time">11:00 AM – 9:00 PM</span>
+        </div>
+        <div class="hours-row" data-day="5">
+          <span class="day-name">FRIDAY</span>
+          <span class="day-time">11:00 AM – 9:00 PM</span>
+        </div>
+        <div class="hours-row" data-day="6">
+          <span class="day-name">SATURDAY</span>
+          <span class="day-time">11:00 AM – 9:00 PM</span>
+        </div>
+        <div class="hours-row" data-day="0">
+          <span class="day-name">SUNDAY</span>
+          <span class="day-time">11:00 AM – 9:00 PM</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+<!-- REVIEWS -->
+<section class="reviews-section" id="reviews">
+  <div class="container">
+    <span class="section-label">What Vikings Are Saying</span>
+    <h2 class="section-title">REAL <em>REVIEWS</em><br>REAL PEOPLE.</h2>
+
+    <div class="reviews-grid">
+
+      <!-- Google Reviews -->
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"The wings here are INSANE. Never frozen, you can taste the difference immediately. The atomic hot sauce is no joke — I cried and ordered more. Best wings in National City, hands down."</p>
+        <div class="review-author">Marcus T.</div>
+        <div class="review-source"><span class="source-dot google-dot"></span> Google Review</div>
+      </div>
+
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"Baby back ribs were fall-off-the-bone perfect. That Memphis BBQ glaze is everything. We got a full rack and it was gone in minutes. This place is a hidden gem!"</p>
+        <div class="review-author">Destiny R.</div>
+        <div class="review-source"><span class="source-dot google-dot"></span> Google Review</div>
+      </div>
+
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"The chipotle fries with pulled pork on top? Life changing. The staff is super friendly and the vibe is great. We keep coming back every week. Phil 4:13 on the wall says it all!"</p>
+        <div class="review-author">Jamie L.</div>
+        <div class="review-source"><span class="source-dot google-dot"></span> Google Review</div>
+      </div>
+
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"Came in for the first time and left completely blown away. The Mango Habanero wings have the perfect balance of sweet and heat. The tenders are crispy perfection. Will definitely be back!"</p>
+        <div class="review-author">Sofia M.</div>
+        <div class="review-source"><span class="source-dot yelp-dot"></span> Yelp Review</div>
+      </div>
+
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"I've tried every wing spot in San Diego and D Wings &amp; Ribs is at the top. Fresh, crispy, saucy — 12 sauces to choose from and every single one is fire. The pulled pork sandwich is unreal too."</p>
+        <div class="review-author">Kevin A.</div>
+        <div class="review-source"><span class="source-dot yelp-dot"></span> Yelp Review</div>
+      </div>
+
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"Family-owned, faith-driven, and absolutely delicious. You feel the love in every bite. The meal deal is unbeatable value. D Wings is our go-to spot for game day, every time!"</p>
+        <div class="review-author">Priscilla V.</div>
+        <div class="review-source"><span class="source-dot yelp-dot"></span> Yelp Review</div>
+      </div>
+
+    </div>
+
+    <div class="reviews-cta">
+      <a href="https://www.google.com/search?q=D+Wings+%26+Ribs+National+City" target="_blank" class="review-btn review-btn-google">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="white"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg>
+        LEAVE A GOOGLE REVIEW
+      </a>
+      <a href="https://www.yelp.com/search?find_desc=D+Wings+Ribs&amp;find_loc=National+City%2C+CA" target="_blank" class="review-btn review-btn-yelp">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="white"><path d="M20.16 12.73l-4.703 1.14c-.46.112-.912-.218-.988-.686l-.002-.02c-.076-.468.25-.905.716-1.017l4.71-1.14c.583-.14 1.12.31 1.12.91l-.002.02c0 .576-.43 1.057-1.004 1.057-.283 0-.566-.1-.774-.264zm-1.433 4.04l-4.025-2.56c-.394-.25-.5-.778-.235-1.158l.013-.018c.265-.38.804-.47 1.198-.22l4.025 2.56c.5.318.57.998.135 1.41l-.013.012c-.4.374-1.015.338-1.4-.072-.128-.138-.21-.3-.24-.476zm-4.867-8.84L16.7 3.09c.355-.476.284-1.143-.16-1.52l-.015-.01c-.447-.38-1.107-.298-1.457.177l-2.857 4.834c-.274.465-.1 1.064.385 1.306l.02.01c.487.24 1.074.04 1.33-.43zm-3.3 11.1l-.74 4.96c-.07.557.318 1.063.876 1.14h.02c.557.075 1.064-.32 1.133-.877l.74-4.96c.082-.547-.31-1.057-.857-1.127l-.02-.002c-.547-.07-1.065.32-1.152.866zm-5.43-7.01c-.547.082-.922.595-.84 1.143l.002.02c.082.547.595.922 1.143.84l4.97-.748c.546-.082.92-.595.838-1.143l-.002-.02c-.082-.547-.595-.92-1.142-.838z"/></svg>
+        LEAVE A YELP REVIEW
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- BLESSED SECTION -->
+<section style="background:var(--black);padding:5rem 2rem;text-align:center;position:relative;overflow:hidden;">
+  <div class="container" style="position:relative;z-index:2;">
+
+    <span class="section-label">Come As You Are</span>
+
+    <div style="position:relative;max-width:800px;margin:2rem auto 0;border:3px solid var(--red);box-shadow:0 0 40px rgba(208,0,0,0.3);">
+      <img src="img/blessing-verse.jpg" loading="lazy" decoding="async" alt="You will be blessed when you come in and blessed when you go out - Deuteronomy 28:6"
+        style="width:100%;display:block;opacity:0.92;">
+    </div>
+
+    <div style="margin-top:2.5rem;">
+      <p style="font-family:'Permanent Marker',cursive;font-size:clamp(1.3rem,3.5vw,2rem);color:var(--gold);line-height:1.5;max-width:650px;margin:0 auto 1.2rem;">
+        Walk through our doors hungry — walk out <em style="color:var(--red);font-style:normal;">full &amp; blessed.</em>
+      </p>
+      <p style="font-family:'Oswald',sans-serif;font-size:0.95rem;letter-spacing:3px;color:rgba(245,240,232,0.5);text-transform:uppercase;">
+        We welcome every Viking to our table · National City, CA
+      </p>
+      <a href="https://order.spoton.com/BL-7952-145C-2973" target="_blank" class="btn btn-primary" style="margin-top:1.8rem;font-size:1.4rem;padding:0.9rem 2.5rem;display:inline-block;">
+        ORDER NOW &amp; COME IN 🔥
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- MISSION -->
+<section class="mission-section">
+  <div class="container">
+    <div class="mission-inner">
+      <span class="section-label" style="color: rgba(245,240,232,0.7);">Our Mighty Why</span>
+      <p class="mission-quote">
+        "We believe in the average man doing extraordinary things. The dreamers who are mocked &amp; laughed at — they're the ones who transform the World."
+      </p>
+      <div class="mission-creds">D WINGS &amp; RIBS</div>
+      <div class="mission-verse">NOTHING IS IMPOSSIBLE · PHIL 4:13</div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer style="background:url('img/footer-bg.jpg') center center / cover no-repeat;position:relative;">
+  <div style="position:absolute;inset:0;background:rgba(0,0,0,0.82);"></div>
+  <div style="position:relative;z-index:2;">
+  <img src="img/logo.jpg" loading="lazy" decoding="async" alt="D Wings &amp; Ribs" style="width:100px;height:100px;border-radius:50%;object-fit:cover;margin:0 auto 0.5rem;display:block;">
+  <div class="footer-sub">Est. 2017 · Never Frozen · Always Fired Up</div>
+  <div style="font-size:0.8rem; color: rgba(245,240,232,0.3); letter-spacing:2px; font-family: 'Oswald', sans-serif;">
+    WINGS · RIBS · TENDERS · CHIPOTLE FRIES · SALADS
+  </div>
+  <div class="footer-blessing">God Bless You! 🙏</div>
+
+  <div style="margin-top:1.5rem;display:flex;justify-content:center;gap:1.5rem;flex-wrap:wrap;">
+    <a href="https://www.instagram.com/dwingsnribsnc?igsh=MzRlODBiNWFlZA==" target="_blank" rel="noopener"
+      style="display:inline-flex;align-items:center;gap:0.5rem;font-family:'Bebas Neue',sans-serif;font-size:1.1rem;letter-spacing:2px;color:var(--white);text-decoration:none;background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888);padding:0.6rem 1.4rem;clip-path:polygon(6px 0%,100% 0%,calc(100% - 6px) 100%,0% 100%);transition:opacity 0.2s;"
+      onmouseover="this.style.opacity='0.85'" onmouseout="this.style.opacity='1'">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
+        <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+      </svg>
+      @DWINGSNRIBSNC
+    </a>
+    <a href="https://www.facebook.com/dwingsnribs?mibextid=ZbWKwL" target="_blank" rel="noopener"
+      style="display:inline-flex;align-items:center;gap:0.5rem;font-family:'Bebas Neue',sans-serif;font-size:1.1rem;letter-spacing:2px;color:var(--white);text-decoration:none;background:#1877F2;padding:0.6rem 1.4rem;clip-path:polygon(6px 0%,100% 0%,calc(100% - 6px) 100%,0% 100%);transition:opacity 0.2s;"
+      onmouseover="this.style.opacity='0.85'" onmouseout="this.style.opacity='1'">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
+        <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+      </svg>
+      DWINGSNRIBS
+    </a>
+    <a href="mailto:info@dwingsusa.com"
+      style="display:inline-flex;align-items:center;gap:0.5rem;font-family:'Bebas Neue',sans-serif;font-size:1.1rem;letter-spacing:2px;color:var(--black);text-decoration:none;background:var(--red);padding:0.6rem 1.4rem;clip-path:polygon(6px 0%,100% 0%,calc(100% - 6px) 100%,0% 100%);transition:opacity 0.2s;"
+      onmouseover="this.style.opacity='0.85'" onmouseout="this.style.opacity='1'">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
+        <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+      </svg>
+      INFO@DWINGSUSA.COM
+    </a>
+  </div>
+  </div>
+</footer>
+
+<script>
+  // ─── HOURS DATA ───
+  // [openHour24, openMin, closeHour24, closeMin]
+  // 0 = closed
+  const SCHEDULE = {
+    0: [11,  0, 21,  0],  // Sunday
+    1: [11,  0, 21,  0],  // Monday
+    2: [11,  0, 21,  0],  // Tuesday
+    3: [11,  0, 21,  0],  // Wednesday
+    4: [11,  0, 21,  0],  // Thursday
+    5: [11,  0, 21,  0],  // Friday
+    6: [11,  0, 21,  0],  // Saturday
+  };
+
+  const DAYS_LONG  = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+  const MONTHS     = ['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV','DEC'];
+
+  function fmt12(h, m) {
+    const ampm = h >= 12 ? 'PM' : 'AM';
+    const h12  = h % 12 || 12;
+    return `${h12}:${String(m).padStart(2,'0')} ${ampm}`;
+  }
+
+  function isOpen(day, nowH, nowM) {
+    const s = SCHEDULE[day];
+    if (!s) return false;
+    const nowMins  = nowH * 60 + nowM;
+    const openMins = s[0] * 60 + s[1];
+    const closeMins= s[2] * 60 + s[3];
+    return nowMins >= openMins && nowMins < closeMins;
+  }
+
+  // ─── HORA DEL RESTAURANTE (no la del visitante) ───
+  // Sin esto, alguien que abra el sitio desde Texas o Nueva York
+  // veria "CLOSED" estando abierto, porque el navegador usa la hora
+  // del celular. Esto fuerza siempre la hora de California.
+  const TZ = 'America/Los_Angeles';
+
+  function nowInShopTZ() {
+    const parts = new Intl.DateTimeFormat('en-US', {
+      timeZone: TZ, weekday: 'short', month: 'numeric', day: 'numeric',
+      hour: 'numeric', minute: 'numeric', second: 'numeric', hour12: false
+    }).formatToParts(new Date());
+
+    const g = t => parts.find(p => p.type === t).value;
+    const WD = { Sun:0, Mon:1, Tue:2, Wed:3, Thu:4, Fri:5, Sat:6 };
+    let hh = parseInt(g('hour'), 10);
+    if (hh === 24) hh = 0;              // en hour12:false, medianoche puede venir como 24
+
+    return {
+      day:    WD[g('weekday')],
+      hour:   hh,
+      minute: parseInt(g('minute'), 10),
+      second: parseInt(g('second'), 10),
+      month:  parseInt(g('month'), 10) - 1,
+      date:   parseInt(g('day'), 10)
+    };
+  }
+
+  function tick() {
+    const now  = nowInShopTZ();
+    const day  = now.day;
+    const h    = now.hour;
+    const m    = now.minute;
+    const s    = now.second;
+    const ampm = h >= 12 ? 'PM' : 'AM';
+    const h12  = h % 12 || 12;
+
+    // Clock
+    document.getElementById('clock-h').textContent  = String(h12).padStart(2,'0');
+    document.getElementById('clock-m').textContent  = String(m).padStart(2,'0');
+    document.getElementById('clock-s').textContent  = String(s).padStart(2,'0');
+    document.getElementById('clock-ampm').textContent = ampm;
+
+    // Date
+    document.getElementById('live-date').textContent =
+      `${DAYS_LONG[day].toUpperCase()} · ${MONTHS[now.month]} ${now.date}`;
+
+    // Open/closed status
+    const open   = isOpen(day, h, m);
+    const badge  = document.getElementById('status-badge');
+    const statusText = document.getElementById('status-text');
+    badge.className  = 'status-badge ' + (open ? 'open' : 'closed');
+    statusText.textContent = open ? 'OPEN NOW' : 'CLOSED NOW';
+
+    // Today's hours display
+    const sched = SCHEDULE[day];
+    const todayEl = document.getElementById('todays-time');
+    if (sched) {
+      todayEl.textContent = fmt12(sched[0], sched[1]) + ' – ' + fmt12(sched[2] === 24 ? 0 : sched[2], sched[3]);
+      if (sched[2] === 24) {
+        todayEl.textContent = fmt12(sched[0], sched[1]) + ' – Midnight';
+      }
+    } else {
+      todayEl.textContent = 'Closed Today';
+    }
+
+    // Highlight today's row
+    document.querySelectorAll('.hours-row').forEach(row => {
+      const d = parseInt(row.dataset.day);
+      if (d === day) {
+        row.classList.add('today');
+        const nameEl = row.querySelector('.day-name');
+        if (!nameEl.querySelector('.today-tag')) {
+          const tag = document.createElement('span');
+          tag.className = 'today-tag';
+          tag.textContent = 'TODAY';
+          nameEl.appendChild(tag);
+        }
+      } else {
+        row.classList.remove('today');
+      }
+    });
+  }
+
+  tick();
+  setInterval(tick, 1000);
+
+  // ─── SMOOTH SCROLL ───
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+      e.preventDefault();
+      document.querySelector(a.getAttribute('href'))?.scrollIntoView({ behavior: 'smooth' });
+    });
+  });
+
+  // ─── SAUCE CHIP CLICK ───
+  document.querySelectorAll('.sauce-chip').forEach(chip => {
+    chip.addEventListener('click', () => {
+      chip.style.transform = 'scale(0.95)';
+      setTimeout(() => chip.style.transform = '', 150);
+    });
+  });
+
+  // ─── SCROLL-IN ANIMATION ───
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry, i) => {
+      if (entry.isIntersecting) {
+        entry.target.style.animationDelay = (i * 0.07) + 's';
+        entry.target.style.animation = 'slideUp 0.6s cubic-bezier(0.16,1,0.3,1) both';
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1 });
+
+  document.querySelectorAll('.menu-card, .deal-card, .hours-row').forEach(el => observer.observe(el));
+
+  // Gallery lightbox
+  const galleryImgs = [
+    { src: "img/original-wings.jpg", cap: "ORIGINAL WINGS" },
+    { src: "img/baby-back-ribs-2.jpg", cap: "BABY BACK RIBS" },
+    { src: "img/chicken-tenders.jpg", cap: "CHICKEN TENDERS" },
+    { src: "img/chipotle-fries.jpg", cap: "CHIPOTLE FRIES" },
+    { src: "img/pulled-pork-sandwich.jpg", cap: "PULL PORK SANDWICH" },
+    { src: "img/salad.jpg", cap: "BUFFALO SALAD" },
+    { src: "img/eat-like-a-viking.jpg", cap: "EAT LIKE A VIKING" },
+    { src: "img/viking-mascot.png", cap: "THE VIKING" },
+    { src: "img/logo-red.png", cap: "D WINGS & RIBS" },
+    { src: "img/chipotle-fries-box.jpg", cap: "CHIPOTLE FRIES" },
+    { src: "img/family-fries.jpg", cap: "FAMILY FRIES" },
+  ];
+  let lightIdx = 0;
+
+  function openLightbox(i) {
+    lightIdx = i;
+    document.getElementById('lb-img').src = galleryImgs[i].src;
+    document.getElementById('lb-caption').textContent = galleryImgs[i].cap;
+    document.getElementById('lightbox').classList.add('active');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeLightbox() {
+    document.getElementById('lightbox').classList.remove('active');
+    document.body.style.overflow = '';
+  }
+  function moveLight(dir) {
+    lightIdx = (lightIdx + dir + galleryImgs.length) % galleryImgs.length;
+    document.getElementById('lb-img').src = galleryImgs[lightIdx].src;
+    document.getElementById('lb-caption').textContent = galleryImgs[lightIdx].cap;
+  }
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') closeLightbox();
+    if (e.key === 'ArrowRight') moveLight(1);
+    if (e.key === 'ArrowLeft') moveLight(-1);
+  });
+
+</script>
+</body>
+</html>
